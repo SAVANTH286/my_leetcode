@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/SAVANTH286/my_leetcode/tree/master/0009-palindrome-number) |
 | [0326-power-of-three](https://github.com/SAVANTH286/my_leetcode/tree/master/0326-power-of-three) |
 ## Recursion
 |  |
